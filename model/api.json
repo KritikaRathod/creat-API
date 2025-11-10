@@ -1,0 +1,16 @@
+[
+    {
+        "id":"1",
+        "name":"kritika",
+        "password":"0987",
+        "city":"khargone"
+        
+    },
+     {
+        "id":"2",
+        "name":"aniket",
+        "password":"87654",
+        "city":"indore"
+        
+    }
+]
